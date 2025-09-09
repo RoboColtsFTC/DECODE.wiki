@@ -1,9 +1,9 @@
 # Welcome to the Decode Wiki Programming Subteam wiki!
 
-#Team Introduction Structure
+# Team Introduction Structure
 
-#Team Meeting Schedule and Calander
+# Team Meeting Schedule and Calander
 
-#Planning 
+# Planning 
 
 
