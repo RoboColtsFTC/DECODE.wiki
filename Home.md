@@ -1,7 +1,9 @@
 Welcome to the DECODE wiki!
 
 
-# **Index**
-
-1.  [[FTC Programming Team Meeting Schedule]]
-2.  [[RoboColts FTC Vision System Guide]]
+# **Planner**
+> 1.  [[FTC Programming Team Meeting Schedule]]
+#**Vision Systems**
+> 1.  [[RoboColts FTC Vision System Guide]]
+#**Reference Material**
+>1. [[Learning Java]]
