@@ -8,6 +8,7 @@ Welcome to the DECODE wiki!
 ## **DECODE Code Design**
 > ### Concepts
 > > 1. [[Launching The Projectile]] 
+> > 2. [[Robot Aiming]] 
 
 ## **Vision Systems**
 > 1.  [[RoboColts FTC Vision System Guide]]
