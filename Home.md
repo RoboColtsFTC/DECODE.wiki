@@ -1,8 +1,9 @@
 Welcome to the DECODE wiki!
 
 
-# **Planner**
-> 1.  [[FTC Programming Team Meeting Schedule]]
+# **Planning**
+## 1.  [[Goals]]
+## 2.  [[FTC Programming Team Meeting Schedule]]
 
 # **DECODE Code Design**
 
