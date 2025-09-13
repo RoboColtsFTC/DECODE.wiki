@@ -1,15 +1,17 @@
 Welcome to the DECODE wiki!
 
 
-# **Planning**
-## 1.  [[Goals]]
-## 2.  [[FTC Programming Team Meeting Schedule]]
+## **Planning**
+> 1.  [[Goals]]
+> 2.  [[FTC Programming Team Meeting Schedule]]
 
-# **DECODE Code Design**
+## **DECODE Code Design**
+> ### Concepts
+> > 1. [[Launching The Projectile]] 
 
 ## **Vision Systems**
 > 1.  [[RoboColts FTC Vision System Guide]]
 
-# **Reference Material**
+## **Reference Material**
 
 >1. [[Learning Java]]
