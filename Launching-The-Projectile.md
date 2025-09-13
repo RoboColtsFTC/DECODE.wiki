@@ -11,8 +11,7 @@ Calculating the trajectory to launch a projectile from a robot into a goal is a 
 To score consistently, you need to find the right combination of initial launch speed and launch angle for your robot's mechanism.
 
 ## Trajectory Reference Diagram
-
-[[Diagram1.svg]]
+![LaunchingDiagram](https://github.com/user-attachments/assets/d1e33687-51a2-426a-a3f0-ed0b013f0e30)
 
 * **v₀:** Initial Velocity (the speed of the projectile as it is launched)
 
