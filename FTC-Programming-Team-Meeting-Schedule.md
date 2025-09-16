@@ -7,9 +7,10 @@ This page outlines the meeting schedule for the **Programming Team** from Septem
 | Date | Day of Week | Time | Focus / Agenda Summary |
 | :---- | :---- | :---- | :---- |
 | **September** |  |  |  |
-| ~~Sep 11, 2025~~ | ~~Thursday~~ | ~~5:00 PM \- 7:00 PM~~ | ~~**Game Analysis & Code Review:** Analyze the DECODE game to define design requirements and review last year's code as a refresher.~~ |
-| ~~Sep 15, 2025~~ | ~~Monday~~ | ~~5:00 PM \- 7:00 PM~~ | **~~Development Environment Setup:~~** ~~Configure laptops, install the SDK~~, and practice flashing code to the robot.|
-| Sep 18, 2025 | Thursday | 5:00 PM \- 7:00 PM | **Software Architecture & Task Assignment:** Define the initial software architecture and assign programming tasks to team members.  |
+| ~~Sept 9,2025~~ | ~~Monday~~ | ~~5:00 PM \- 7:00 PM~~ | ~~**Game Analysis & Code Review:** Analyze the DECODE game to define design requirements and review last year's code as a refresher.~~ |
+| ~~Sep 11, 2025~~ | ~~Thursday~~ | ~~5:00 PM \- 7:00 PM~~ | **~~Development Environment Setup:~~** ~~Configure laptops, install the SDK~~ |
+| ~~Sep 15, 2025~~ | ~~Monday~~ | ~~5:00 PM \- 7:00 PM~~ | **~~Software Architecture & Task Assignment:~~** ~~Define the initial software architecture and assign programming tasks to team members, and practice flashing code to the robot.~~ |
+| Sep 18, 2025 | Thursday | 5:00 PM \- 7:00 PM | **Setup Perception and Actuation Bench** and Start Programing |
 | Sep 22, 2025 | Monday | 5:00 PM \- 7:00 PM | **AprilTag & TeleOp Development:** Begin developing software for AprilTag recognition and the TeleOp driver practice robot. |
 | Sep 25, 2025 | Thursday | 5:00 PM \- 7:00 PM | **Continue AprilTag & TeleOp Development:** Continue coding and refining the AprilTag and TeleOp driver practice software. |
 | Sep 29, 2025 | Monday | 5:00 PM \- 7:00 PM | **Finalize TeleOp & AprilTag Software:** Complete and wrap up development for the TeleOp driver robot and AprilTag functionalities. |
@@ -66,7 +67,3 @@ This is a template for how our programming meetings will generally be structured
 * Give a summary of programming progress, issues, and breakthroughs.  
 * Create action items and a to-do list for the next meeting.  
 * **Mandatory clean-up of the workspace.**
-
-
-   
-
