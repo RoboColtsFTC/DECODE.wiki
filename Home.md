@@ -9,7 +9,8 @@ Welcome to the DECODE wiki!
 > ### Architecture
 ![FunctionalBlockDiagram drawio](https://github.com/user-attachments/assets/7a1481e9-d437-49f2-bccb-2ebdf486e84c)
 
-> ## **Controls and Actuation Programming Subgroup**
+## **Controls and Actuation Programming Subgroup**
+
 > > ### Getting Started
 > > > 1. [Control System Introduction](https://ftc-docs.firstinspires.org/en/latest/programming_resources/shared/control_system_intro/The-FTC-Control-System.html)
 > > > 2. [Required Materials](https://ftc-docs.firstinspires.org/en/latest/programming_resources/shared/required_materials/Required-Materials.html)
