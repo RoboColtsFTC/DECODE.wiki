@@ -39,6 +39,10 @@ Welcome to the DECODE wiki!
 > > > >  6. [AprilTag Localization](https://ftc-docs.firstinspires.org/en/latest/apriltag/vision_portal/apriltag_localization/apriltag-localization.html)
 > > > >  7. [AprilTag Test Images](https://ftc-docs.firstinspires.org/en/latest/apriltag/opmode_test_images/opmode-test-images.html)
 
+## Calibration
+[Camera Calibration Video](https://www.youtube.com/watch?v=bTcCY3DZM0k)
+
+
 ## **How it Works**
 > 1.  [[RoboColts FTC Vision System Guide]]
 
