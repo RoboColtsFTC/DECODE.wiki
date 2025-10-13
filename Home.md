@@ -22,10 +22,11 @@ Welcome to the DECODE wiki!
 > > > 8. [Connecting a Laptop to a Program & Manage Wi-Fi Network](https://ftc-docs.firstinspires.org/en/latest/programming_resources/shared/program_and_manage_network/Connecting-a-Laptop-to-the-Program-%26-Manage-Network.html)
 > > > 9. [Installing a Javascript Enabled Browser](https://ftc-docs.firstinspires.org/en/latest/programming_resources/shared/installing_javascript_browser/Installing-a-Javascript-Enabled-Browser.html)
 > > > 10. [Managing a Control Hub](https://ftc-docs.firstinspires.org/en/latest/programming_resources/shared/managing_control_hub/Managing-a-Control-Hub.html)
+
 > > ### Go Builda Pinpoint IMU
-> > > 1.[GoBilda pinpoint IMU](https://www.gobilda.com/pinpoint-odometry-computer-imu-sensor-fusion-for-2-wheel-odometry/?srsltid=AfmBOopIzMGDVPG2aGSca9aRQ4J7YFRBTUBSgGSn5fEMCmU0i9dDtMd_)
-> > > 2.[Driver & Example Code](https://github.com/goBILDA-Official/FtcRobotController-Add-Pinpoint/tree/goBILDA-Odometry-Driver)
-> > > 3.[User Guide](https://www.gobilda.com/content/user_manuals/3110-0002-0001%20User%20Guide.pdf)
+> > > 1. [GoBilda pinpoint IMU](https://www.gobilda.com/pinpoint-odometry-computer-imu-sensor-fusion-for-2-wheel-odometry/?srsltid=AfmBOopIzMGDVPG2aGSca9aRQ4J7YFRBTUBSgGSn5fEMCmU0i9dDtMd_)
+> > > 2. [Driver & Example Code](https://github.com/goBILDA-Official/FtcRobotController-Add-Pinpoint/tree/goBILDA-Odometry-Driver)
+> > > 3. [User Guide](https://www.gobilda.com/content/user_manuals/3110-0002-0001%20User%20Guide.pdf)
 
 > > ### Road Runner
 > > > 1. [Learning Road Runner](https://learnroadrunner.com/)
@@ -58,3 +59,4 @@ Welcome to the DECODE wiki!
 ## **Reference Material**
 
 >1. [[Learning Java]]
+***
