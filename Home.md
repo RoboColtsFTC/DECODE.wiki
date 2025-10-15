@@ -31,7 +31,8 @@ Welcome to the DECODE wiki!
 > > ### Road Runner
 > > > 1. [Learning Road Runner](https://learnroadrunner.com/)
 > > > 2. [Road Runner Quick Start](https://github.com/acmerobotics/road-runner-quickstart/tree/master)
-
+> > ### PID Control
+> >  > 1.[[Using a PID Controller in FTC: A Guide]]
  
 > > ### How it Works
 > > > 1. [[Launching The Projectile]] 
